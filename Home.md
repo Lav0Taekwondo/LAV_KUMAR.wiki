@@ -1,7 +1,7 @@
 ### The Inspiring Journey of Lav Kumar: A Rising Star in Taekwondo
 
 **Introduction**
- 
+ ![Lav Kumar Taekwondo player](https://raw.githubusercontent.com/Lav0Taekwondo/LAV_KUMAR/main/.github/Lav%20Kumar%20taekwondo%20player%20in%20school.jpg)
 
 Lav Kumar, a name that resonates with dedication and excellence in the world of Taekwondo, has been making waves with his impressive skills and achievements. Hailing from Arrah, Bhojpur, India, Lav's journey in martial arts began at a tender age and has been marked by numerous accolades and a relentless pursuit of mastery.
 
