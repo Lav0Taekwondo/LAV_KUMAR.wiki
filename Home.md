@@ -8,7 +8,7 @@ Lav Kumar, a name that resonates with dedication and excellence in the world of 
 **Early Beginnings**
 
 Lav's passion for martial arts ignited when he was just six years old. His natural athleticism and determination quickly set him apart from his peers. He began his training in Taekwondo, a Korean martial art known for its dynamic kicks and powerful strikes. Lav's early years were filled with rigorous training sessions, where he honed his skills and developed a deep understanding of the sport.
-
+![Lav win silver medal in Taekwondo. ](https://raw.githubusercontent.com/Lav0Taekwondo/LAV_KUMAR/main/.github/lav%20.png)
 **Achievements and Milestones**
 
 Lav's dedication to Taekwondo has earned him several prestigious medals and titles. Notably, he clinched silver medals at the FIT India Championships in 2021 and 2023, showcasing his prowess on a national stage⁸. His success continued with another silver medal at the Varanasi Taekwondo Championship in 2023. These achievements are a testament to his hard work, discipline, and unwavering commitment to the sport.
