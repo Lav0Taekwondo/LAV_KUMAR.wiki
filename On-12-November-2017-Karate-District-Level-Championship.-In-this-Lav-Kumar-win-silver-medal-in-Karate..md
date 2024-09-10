@@ -1,0 +1,1 @@
+On 12 November ## 2017 Karate District Level Championship. In this Lav Kumar win silver medal in Karate. 
