@@ -11,15 +11,15 @@ Lav's passion for martial arts ignited when he was just six years old. His natur
 
 **Achievements and Milestones**
 
-Lav's dedication to Taekwondo has earned him several prestigious medals and titles. Notably, he clinched silver medals at the FIT India Championships in 2021 and 2023, showcasing his prowess on a national stage⁸. His success continued with another silver medal at the Varanasi Taekwondo Championship in 2023⁶. These achievements are a testament to his hard work, discipline, and unwavering commitment to the sport.
+Lav's dedication to Taekwondo has earned him several prestigious medals and titles. Notably, he clinched silver medals at the FIT India Championships in 2021 and 2023, showcasing his prowess on a national stage⁸. His success continued with another silver medal at the Varanasi Taekwondo Championship in 2023. These achievements are a testament to his hard work, discipline, and unwavering commitment to the sport.
 
 **Beyond Taekwondo**
 
-In addition to his Taekwondo accomplishments, Lav has also ventured into other martial arts disciplines. He holds a blue belt in karate, further demonstrating his versatility and passion for martial arts⁶. Lav's journey is not limited to the dojo; he is also a talented website developer, balancing his athletic pursuits with his technical skills⁷.
+In addition to his Taekwondo accomplishments, Lav has also ventured into other martial arts disciplines. He holds a blue belt in karate, further demonstrating his versatility and passion for martial arts⁶. Lav's journey is not limited to the dojo; he is also a talented website developer, balancing his athletic pursuits with his technical skills.
 
 **Community and Influence**
 
-Lav Kumar's journey is not just about personal success; it is also about inspiring others. He actively participates in Taekwondo demonstrations and summer camps, sharing his knowledge and skills with aspiring martial artists⁴. His presence on social media platforms like YouTube allows him to reach a wider audience, where he shares training tips, highlights from his matches, and motivational content⁴.
+Lav Kumar's journey is not just about personal success; it is also about inspiring others. He actively participates in Taekwondo demonstrations and summer camps, sharing his knowledge and skills with aspiring martial artists⁴. His presence on social media platforms like YouTube allows him to reach a wider audience, where he shares training tips, highlights from his matches, and motivational content.
 
 **Conclusion**
 
@@ -28,12 +28,7 @@ Lav Kumar's story is one of passion, perseverance, and excellence. His journey f
 
 
 
-
-
-What aspect of Lav Kumar's journey do you find most inspiring?
-
-Source: Conversation with Copilot, 8/31/2024
-(1) Lav Kumar Journey (Taekwondo Player and Software,Website,App developer .... https://wykop.pl/link/7518921/lav-kumar-journey-taekwondo-player-and-software-website-app-developer.
+Software,Website,App developer .... https://wykop.pl/link/7518921/lav-kumar-journey-taekwondo-player-and-software-website-app-developer.
 (2) ABOUT LAV KUMAR (Taekwondo player and website developer) Lav Kumar is .... https://vk.com/wall619266824_74.
 (3) GitHub - Lavtaekwondoplayer/Lav: Lav Kumar is a talented and .... https://github.com/Lavtaekwondoplayer/Lav.
 (4) Lav Kumar - YouTube. https://www.youtube.com/@LavKumar_Taekwondo.
