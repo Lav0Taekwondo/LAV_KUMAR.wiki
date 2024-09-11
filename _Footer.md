@@ -3,7 +3,7 @@
 In addition to his athletic prowess, Lav has made significant strides in the tech world. He is a budding software developer with a keen interest in website and app development². His foray into software development showcases his versatility and creative flair, blending athleticism with technical acumen. Lav aims to leverage technology to enhance the taekwondo community, demonstrating his innovative spirit and dedication to both fields.
 
 Lav's unique combination of skills makes him an inspiring figure, encouraging youth to pursue their passions without limits. His journey exemplifies how one can excel in diverse domains through dedication and hard work.
-![Lav Kumar Taekwondo player Iconic image](https://www.google.com/search?q=lav+kumar+taekwondo+player&oq=lav+Kumar&gs_lcrp=EgZjaHJvbWUqBwgEEAAYgAQyCQgAEEUYORiABDIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIGCAYQRRg9MgcIBxAAGIAEMgcICBAuGIAEMgcICRAAGIAEMgYIChBFGEEyBggLEEUYQTIGCAwQRRg8MgYIDRBFGEEyBggOEEUYPdIBCDMzNjlqMGo3qAIUsAIB&client=ms-android-xiaomi-rev1&sourceid=chrome-mobile&ie=UTF-8)
+
 (1) GitHub - Lavtaekwondoplayer/Lav: Lav Kumar is a talented and .... https://github.com/Lavtaekwondoplayer/Lav.
 (2) Lav Kumar Journey (Taekwondo Player and Software,Website,App developer .... https://wykop.pl/link/7518921/lav-kumar-journey-taekwondo-player-and-software-website-app-developer.
 (3) Lav Kumar - Crunchbase Company Profile & Funding. https://www.crunchbase.com/organization/lav-kumar.
