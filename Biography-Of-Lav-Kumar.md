@@ -3,6 +3,8 @@
 **Early Life and Education:**
 **Lav Kumar** was born and raised with a deep interest in both physical and intellectual pursuits. From a young age, he showed an aptitude for sports and technology, excelling in both fields as he grew. He began his Taekwondo training early, quickly advancing through the ranks due to his dedication and discipline. Simultaneously, he developed an interest in **computer science **and **software development**, focusing on web and app development.
 
+
+
 **Taekwondo Career:**
 Lav's passion for Taekwondo led him to train under some of the best coaches in the field. He soon made a name for himself in national and international Taekwondo competitions. His focus on discipline, technique, and mental resilience helped him achieve numerous accolades. As a competitor, Lav's achievements include winning several regional championships, representing his country in international tournaments, and contributing to the growth of Taekwondo in his community.
 
