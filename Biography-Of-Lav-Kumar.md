@@ -1,4 +1,4 @@
-** Lav Kumar** - Taekwondo Player & Software Developer
+**Lav Kumar** - Taekwondo Player & Software Developer
 
 **Early Life and Education:**
 **Lav Kumar** was born and raised with a deep interest in both physical and intellectual pursuits. From a young age, he showed an aptitude for sports and technology, excelling in both fields as he grew. He began his Taekwondo training early, quickly advancing through the ranks due to his dedication and discipline. Simultaneously, he developed an interest in **computer science **and **software development**, focusing on web and app development.
